@@ -18,6 +18,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - None yet.
 
+## [0.7.5] - 2026-11-11
+
+### Security
+
+- Bumped `zod` to 4.6.7 to address GHSA-mrhx-c7xc-m3w5, memory exhaustion while validating oversized constrained collections. Within the existing `^4.3.6` range; no API changes.
+- Bumped transitive dependency `body-parser` to 2.4.0 (via `express`) to address GHSA-27r3-jxmh-p828, a denial of service via trailing bytes after a compressed request body. Pulls in `iconv-lite` 0.7.3.
+- Bumped transitive dependency `qs` to 6.17.1 (via `express`/`body-parser`) to address GHSA-6pq8-jhm2-2vcw, an uncaught `TypeError` (DoS) in `qs.stringify` with `arrayFormat: 'comma'` on array elements carrying a non-callable own `toString`.
+
 ## [0.7.4] - 2026-10-22
 
 ### Security

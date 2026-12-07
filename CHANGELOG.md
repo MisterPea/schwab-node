@@ -18,6 +18,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - None yet.
 
+## [0.7.6] - 2026-12-07
+
+### Security
+
+- Bumped `ws` to 8.23.1 to address GHSA-37g9-w4hg-h9qr, memory exhaustion (DoS) via unbounded automatic pong responses. Within the existing `^8.19.0` range; no API changes.
+
 ## [0.7.5] - 2026-11-11
 
 ### Security

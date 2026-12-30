@@ -18,6 +18,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - None yet.
 
+## [0.7.7] - Unreleased
+
+### Security
+
+- Bumped transitive dev dependency `vite` to 8.4.6 (via `vitest`) to address GHSA-p4f5-76q4-ffq7, remote code execution through a network-exposed development server. Pulls in `rolldown` 1.6.0, `postcss` 8.5.35, and `source-map-js` 1.3.0. Build/test tooling only; not reachable from published package code.
+- Bumped transitive dev dependency `semver` to 7.8.6 (via `@vitest/coverage-v8`) to address GHSA-rfgr-cjwv-66j6, a regular expression denial of service (ReDoS) in range parsing. Test tooling only; not reachable from published package code.
+
 ## [0.7.6] - 2026-12-07
 
 ### Security
